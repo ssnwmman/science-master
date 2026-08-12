@@ -234,6 +234,30 @@ p.lede { color: var(--text-muted); margin-top: 4px; }
 
 .keyword-box ul { margin: 8px 0 0; padding-left: 20px; }
 
+.concept-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+
+.concept-table th, .concept-table td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.concept-table th {
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.concept-table td:first-child { white-space: nowrap; }
+
+.table-scroll { overflow-x: auto; }
+
 .todo-note {
   border: 1px dashed var(--border);
   border-radius: 10px;
