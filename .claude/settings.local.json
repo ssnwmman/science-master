@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:namu.wiki)",
+      "WebFetch(domain:22txbook.m-teacher.co.kr)",
+      "WebFetch(domain:eduteacher.mirae-n.com)",
+      "Bash(pdfinfo \"/c/Users/PC/OneDrive/Desktop/통합과학2.pdf\")",
+      "Read(//c/Users/PC/AppData/Local/Temp/claude/C--Users-PC-OneDrive-Desktop---2------/96e4d445-bff7-4410-a860-edcfca866de6/scratchpad/**)",
+      "Bash(pdftotext -f 1 -l 40 -layout \"/c/Users/PC/OneDrive/Desktop/통합과학2.pdf\" toc.txt)",
+      "Bash(echo \"---exit:$?---\")",
+      "Bash(mkdir -p \"/c/Users/PC/AppData/Local/Temp/claude/C--Users-PC-OneDrive-Desktop---2------/96e4d445-bff7-4410-a860-edcfca866de6/scratchpad/toc-imgs\")",
+      "Bash(pdftoppm -f 1 -l 12 -r 100 -png \"/c/Users/PC/OneDrive/Desktop/통합과학2.pdf\" page)",
+      "Bash(python -c \"import fitz; print\\('pymupdf ok'\\)\")",
+      "Bash(python -c \"import pypdfium2; print\\('pypdfium2 ok'\\)\")",
+      "Bash(ls /mingw64/bin | grep -i pdf; ls /mingw64/bin | grep -i poppler)",
+      "Bash(which tesseract *)",
+      "Bash(awk 'NR==38,NR==275' pages/1-1-quiz.html)",
+      "Bash(awk 'NR==276,NR==330' pages/1-1-quiz.html)",
+      "Bash(awk 'NR==37,NR==279' pages/1-2-quiz.html)",
+      "Bash(awk 'NR==280,NR==396' pages/1-2-quiz.html)",
+      "Bash(awk 'NR==280,NR==402' pages/1-2-quiz.html)",
+      "Bash(python3 -c \"print\\('no python'\\)\")",
+      "Bash(node -e \"1\")",
+      "Bash(awk 'NR==37,NR==255' pages/1-3-quiz.html)",
+      "Bash(awk 'NR==256,NR==372' pages/1-3-quiz.html)",
+      "Bash(awk '/QUESTION_POOL_BASIC = \\\\[/,/QUESTION_POOL_ADVANCED = \\\\[/' pages/1-3-quiz.html)",
+      "Bash(awk '/QUESTION_POOL_ADVANCED = \\\\[/,/renderQuizTabs/' pages/1-3-quiz.html)"
+    ]
+  }
+}

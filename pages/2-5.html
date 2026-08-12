@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>전기 에너지의 생산 | 통합과학2 마스터</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main class="container">
+    <section class="page-hero">
+      <div class="eyebrow">Ⅱ. 환경과 에너지 · 개념 학습</div>
+      <h1>전기 에너지의 생산</h1>
+    </section>
+
+    <div class="concept-box">
+      <h2>1. 전자기 유도</h2>
+      <p>코일 주위에서 <b>자석을 움직이거나 자기장이 변하면</b>, 코일에 전류가 흐르는 현상을 <b>전자기 유도</b>라고 하며, 이때 흐르는 전류를 <b>유도 전류</b>라고 한다.</p>
+      <ul>
+        <li>자석을 코일에 가까이 하거나 멀리 할 때만 유도 전류가 흐른다. (자석을 코일 속에 가만히 넣어 두면 자기장이 변하지 않으므로 유도 전류가 흐르지 않는다.)</li>
+        <li>자석을 가까이 할 때와 멀리 할 때 유도 전류의 방향은 서로 <b>반대</b>이다.</li>
+        <li>자석을 더 빠르게 움직이거나, 자석의 세기가 강할수록, 코일을 더 촘촘히 감을수록 유도 전류의 세기가 커진다.</li>
+      </ul>
+
+      <h2>2. 발전기의 원리</h2>
+      <p><b>발전기</b>는 전자기 유도를 이용해 전류를 계속 만들어 내는 장치이다. 자석 속에서 <b>코일을 지속적으로 회전</b>시키면(또는 코일 속에서 자석을 회전시키면), 코일을 통과하는 자기장이 끊임없이 변하면서 유도 전류가 계속 발생한다.</p>
+      <p>코일이 반 바퀴(180˚) 회전할 때마다 코일에 유도되는 전류의 방향이 바뀌는데, 이렇게 <b>시간에 따라 방향과 세기가 주기적으로 바뀌는 전류</b>를 <b>교류</b>라고 한다. (일반 가정에 공급되는 전기는 교류이다.) 이와 달리 방향이 항상 일정한 전류를 직류라고 하며, 건전지가 공급하는 전류가 그 예이다.</p>
+
+      <h2>3. 여러 발전 방식의 공통 원리</h2>
+      <p>화력·수력·원자력 발전은 에너지원은 다르지만, 모두 <b>터빈을 회전시켜 발전기 속 코일을 돌리고, 전자기 유도로 전기를 생산</b>한다는 공통점이 있다.</p>
+      <ul>
+        <li><b>화력 발전</b>: 화석 연료 연소 → 물을 끓여 고온·고압 수증기 생성 → 수증기가 터빈을 회전 → 발전기(코일) 회전 → 전기 생산</li>
+        <li><b>수력 발전</b>: 높은 곳의 물이 떨어지는 힘(위치 에너지) → 터빈 회전 → 발전기(코일) 회전 → 전기 생산</li>
+        <li><b>원자력 발전</b>: 우라늄의 핵분열 에너지로 물을 끓임 → 수증기가 터빈을 회전 → 발전기(코일) 회전 → 전기 생산</li>
+        <li><b>풍력 발전</b>: 바람이 직접 터빈(날개)을 회전 → 발전기(코일) 회전 → 전기 생산</li>
+      </ul>
+      <p>반면 <b>태양광 발전</b>은 터빈이나 코일의 회전 없이, 태양 전지를 이용해 빛에너지를 <b>직접</b> 전기 에너지로 전환한다는 점에서 다른 발전 방식과 구별되는 예외적인 방식이다.</p>
+    </div>
+
+    <div class="keyword-box">
+      <h3>꼭 기억할 키워드</h3>
+      <ul>
+        <li>전자기 유도 / 유도 전류</li>
+        <li>발전기 (코일 + 자석의 상대적 회전)</li>
+        <li>교류 (방향과 세기가 주기적으로 변함) / 직류</li>
+        <li>터빈</li>
+        <li>화력·수력·원자력·풍력 발전의 공통 원리</li>
+        <li>태양광 발전 (터빈·코일 없이 직접 전환, 예외)</li>
+      </ul>
+    </div>
+
+    <nav class="page-nav" id="page-nav"></nav>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="../data/units.js"></script>
+  <script src="../js/app.js"></script>
+  <script>
+    const SUB_ID = "2-5";
+    renderHeader("2");
+    renderFooter();
+    markStudied(SUB_ID);
+    renderConceptNav("page-nav", SUB_ID);
+  </script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>통합과학2 마스터 | 미래엔 기준</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main class="container">
+    <section class="page-hero">
+      <div class="eyebrow">고1 통합과학2 · 미래엔 · 2022 개정 교육과정</div>
+      <h1>통합과학2 마스터</h1>
+      <p class="lede">단원별 핵심 개념 정리와 확인 문제로 통합과학2를 끝까지 완주해봐요.</p>
+    </section>
+
+    <div class="overall-card">
+      <div style="display:flex; justify-content:space-between; align-items:baseline;">
+        <strong>전체 학습 진도</strong>
+        <span id="overall-pct">0%</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="overall-fill" style="width:0%"></div></div>
+    </div>
+
+    <div class="unit-grid" id="unit-grid"></div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="data/units.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    renderHeader("home");
+    renderFooter();
+
+    function renderDashboard() {
+      const grid = document.getElementById("unit-grid");
+      const progress = loadProgress();
+      let totalSubs = 0;
+      let totalDone = 0;
+
+      UNITS.forEach((unit) => {
+        totalSubs += unit.subs.length;
+        const doneCount = unit.subs.filter((s) => progress[s.id] && progress[s.id].studied).length;
+        totalDone += doneCount;
+        const pct = Math.round((doneCount / unit.subs.length) * 100);
+
+        const card = document.createElement("div");
+        card.className = "unit-card";
+        card.style.borderTop = `4px solid ${unit.color}`;
+
+        let subItems = unit.subs
+          .map((s) => {
+            const done = progress[s.id] && progress[s.id].studied;
+            return `<li><a href="pages/${s.id}.html"><span>${s.title}</span><span class="status-dot ${done ? "done" : ""}"></span></a></li>`;
+          })
+          .join("");
+
+        card.innerHTML = `
+          <div class="unit-card-head">
+            <h3>${unit.title}</h3>
+            <span class="unit-pct">${doneCount}/${unit.subs.length} · ${pct}%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" style="width:${pct}%; background:${unit.color}"></div></div>
+          <ul class="sub-list">${subItems}</ul>
+          <a class="test-link" href="pages/${unit.testId}.html">✅ ${unit.testTitle} 보러가기 →</a>
+        `;
+        grid.appendChild(card);
+      });
+
+      const overallPct = totalSubs ? Math.round((totalDone / totalSubs) * 100) : 0;
+      document.getElementById("overall-pct").textContent = overallPct + "%";
+      document.getElementById("overall-fill").style.width = overallPct + "%";
+    }
+
+    renderDashboard();
+  </script>
+</body>
+</html>

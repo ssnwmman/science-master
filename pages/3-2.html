@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>빅데이터의 활용 | 통합과학2 마스터</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main class="container">
+    <section class="page-hero">
+      <div class="eyebrow">Ⅲ. 과학과 미래 사회 · 개념 학습</div>
+      <h1>빅데이터의 활용</h1>
+    </section>
+
+    <div class="concept-box">
+      <h2>1. 빅데이터란?</h2>
+      <p><b>빅데이터</b>는 기존의 방식으로는 저장·관리·분석하기 어려울 만큼 <b>방대한 양의 데이터</b>를 의미한다. 스마트폰, SNS, 사물 인터넷(IoT) 센서 등을 통해 우리 주변에서 실시간으로 엄청난 양의 데이터가 만들어지고 있다.</p>
+      <p>빅데이터는 흔히 다음과 같은 특징(3V)으로 설명된다.</p>
+      <ul>
+        <li><b>규모(Volume)</b>: 데이터의 양이 매우 방대하다.</li>
+        <li><b>속도(Velocity)</b>: 데이터가 실시간으로 빠르게 생성되고 처리된다.</li>
+        <li><b>다양성(Variety)</b>: 문자, 사진, 영상, 위치 정보 등 다양한 형태의 데이터로 이루어져 있다.</li>
+      </ul>
+
+      <h2>2. 빅데이터의 활용 사례</h2>
+      <ul>
+        <li><b>맞춤형 추천 서비스</b>: 쇼핑몰이나 동영상 플랫폼이 사용자의 이용 기록을 분석해 관심 있을 만한 상품·영상을 추천한다.</li>
+        <li><b>교통·내비게이션</b>: 실시간 차량 위치 데이터를 분석해 가장 빠른 경로를 안내하고 교통 정체를 예측한다.</li>
+        <li><b>감염병 대응</b>: 확진자의 이동 데이터를 분석해 감염 경로를 파악하고 확산을 예측하는 데 활용한다.</li>
+        <li><b>기상 예측</b>: 방대한 기상 관측 데이터를 분석해 날씨 예측의 정확도를 높인다.</li>
+        <li><b>의료 분야</b>: 대규모 의료 데이터를 분석해 질병을 예측하거나 맞춤형 치료법을 제시하는 데 활용한다.</li>
+        <li><b>기업 마케팅</b>: 소비자의 구매 패턴을 분석해 효과적인 마케팅 전략을 수립한다.</li>
+      </ul>
+
+      <h2>3. 빅데이터의 의의와 한계</h2>
+      <p>빅데이터를 분석하면 사람이 직접 파악하기 어려운 <b>숨겨진 패턴이나 경향</b>을 발견할 수 있어, 더 정확한 예측과 효율적인 의사 결정에 도움을 준다.</p>
+      <p>하지만 다음과 같은 문제점도 함께 고려해야 한다.</p>
+      <ul>
+        <li><b>개인 정보 유출 위험</b>: 데이터에 개인을 특정할 수 있는 정보가 포함될 경우 사생활 침해로 이어질 수 있다.</li>
+        <li><b>데이터 편향</b>: 수집된 데이터 자체가 한쪽으로 치우쳐 있으면, 분석 결과나 결론도 왜곡될 수 있다.</li>
+        <li><b>데이터 품질 문제</b>: 잘못되거나 부정확한 데이터가 섞이면 분석 결과의 신뢰도가 떨어질 수 있다.</li>
+      </ul>
+    </div>
+
+    <div class="keyword-box">
+      <h3>꼭 기억할 키워드</h3>
+      <ul>
+        <li>빅데이터 (규모·속도·다양성, 3V)</li>
+        <li>맞춤형 추천 서비스</li>
+        <li>실시간 교통 정보 분석</li>
+        <li>감염병 확산 예측 / 기상 예측</li>
+        <li>데이터 기반 의사 결정</li>
+        <li>개인 정보 유출 / 데이터 편향 (한계)</li>
+      </ul>
+    </div>
+
+    <nav class="page-nav" id="page-nav"></nav>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="../data/units.js"></script>
+  <script src="../js/app.js"></script>
+  <script>
+    const SUB_ID = "3-2";
+    renderHeader("3");
+    renderFooter();
+    markStudied(SUB_ID);
+    renderConceptNav("page-nav", SUB_ID);
+  </script>
+</body>
+</html>

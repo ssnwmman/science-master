@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>용어사전 | 통합과학2 마스터</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main class="container">
+    <section class="page-hero">
+      <div class="eyebrow">핵심 개념 검색</div>
+      <h1>용어사전</h1>
+      <p class="lede">통합과학2 전체 단원의 핵심 용어를 한 곳에서 검색해보세요.</p>
+    </section>
+
+    <input id="search-box" type="text" placeholder="용어 검색 (예: 자연선택, 중화반응, 전자기 유도...)"
+      style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--border); font-size:0.95rem; margin-bottom:20px; background:var(--surface); color:var(--text);" />
+
+    <div id="term-list" class="unit-grid"></div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="data/units.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    renderHeader("glossary");
+    renderFooter();
+
+    // TODO: 단원별 콘텐츠 작성 시 실제 용어 정의로 채울 예정
+    const TERMS = [];
+
+    function renderTerms(filter) {
+      const list = document.getElementById("term-list");
+      list.innerHTML = "";
+      const filtered = TERMS.filter((t) => !filter || t.term.includes(filter));
+
+      if (filtered.length === 0) {
+        list.innerHTML = `<div class="todo-note">📚 용어사전 콘텐츠는 준비 중입니다. 각 단원 학습 콘텐츠 작성 시 함께 채워질 예정이에요.</div>`;
+        return;
+      }
+      filtered.forEach((t) => {
+        const card = document.createElement("div");
+        card.className = "unit-card";
+        card.innerHTML = `<h3>${t.term}</h3><p>${t.def}</p>`;
+        list.appendChild(card);
+      });
+    }
+
+    document.getElementById("search-box").addEventListener("input", (e) => renderTerms(e.target.value.trim()));
+    renderTerms("");
+  </script>
+</body>
+</html>
